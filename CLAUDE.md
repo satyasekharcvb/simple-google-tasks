@@ -22,4 +22,4 @@ Instructions:
 Happy journey! :tada:
 
 ### Slack Message Instructions
-Format the message in proper paragraphs. The following labels must be in bold text - Airline, Flight Number, From, and To.
+Format the message in proper paragraphs. The following labels must be in bold text - Airline, Flight Number, From, and To.The greeting in the message should at mention with the slack label of the user.
